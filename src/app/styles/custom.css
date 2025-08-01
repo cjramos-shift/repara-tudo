@@ -1,0 +1,51 @@
+/* backgrounds */
+
+/* border */
+
+/* text decoration */
+.text-yellow-down-border:hover {
+  display: inline-block; /* needed for transform */
+  border-bottom: 5px solid #FFBA5B;
+  transition: all 0.2s ease-in-out;
+  /* transform: translateY(-5px); */
+}
+
+.text-blue-down-border:hover {
+  border-bottom: 5px solid #143D73;
+  padding-bottom: 10px;
+}
+
+/* fonts */
+.font-white {
+  color: white;
+  font-weight: bolder;
+}
+
+/* buttons */
+.yellow-button {
+  color: #143D73;
+  font-weight: bolder;
+  background-color: #FFBA5B;
+  cursor: pointer;
+}
+
+.yellow-button:hover {
+  color: #FFBA5B;
+  font-weight: bolder;
+  background-color: #143D73;
+  cursor: pointer;
+}
+
+.blue-button {
+  color: #FFBA5B;
+  font-weight: bolder;
+  background-color: #143D73;
+  cursor: pointer;
+}
+
+.blue-button:hover {
+  color: #143D73;
+  font-weight: bolder;
+  background-color: #FFBA5B;
+  cursor: pointer;
+}
